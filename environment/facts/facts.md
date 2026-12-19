@@ -26,7 +26,7 @@ Prices, limits and policies. One row per fact. Only rows with status `confirmed`
 | plan.cancel | Cancel in Settings > Billing > Cancel plan; the plan stays active until the period ends | confirmed | docs/billing-and-invoices.md | Tara |
 | credits.rollover | Unused credits do NOT roll over; the balance resets to the plan amount at renewal | confirmed | docs/plans-and-credits.md | Kabir |
 | credits.topup_price | Top-up: $20 per 1,000 credits, any plan | confirmed | docs/plans-and-credits.md | Tara |
-| credits.topup_expiry | Top-up credits stay valid for 90 days | unconfirmed | Slack thread 2026-08, Tara | Tara |
+| credits.topup_expiry | Top-up credits stay valid for 90 days, then they expire | confirmed | Slack thread 2026-08, Tara; human decision 2026-12-19 | Tara |
 | credits.cost_email | 1 credit per email sent | confirmed | docs/plans-and-credits.md | Kabir |
 | credits.cost_linkedin_invite | 2 credits per LinkedIn connection invite | confirmed | docs/plans-and-credits.md | Kabir |
 | credits.cost_linkedin_message | 1 credit per LinkedIn message | confirmed | docs/plans-and-credits.md | Kabir |
@@ -43,7 +43,7 @@ Prices, limits and policies. One row per fact. Only rows with status `confirmed`
 | refund.who_approves | Only Ops (Tara) approves refunds; support cannot promise one | confirmed | docs/internal/ops-notes.md | Tara |
 | billing.invoice_location | Settings > Billing > Invoices, PDF download | confirmed | docs/billing-and-invoices.md | Tara |
 | billing.tax_id | Add VAT or tax ID in Settings > Billing > Company details; it only appears on invoices issued after you add it | confirmed | docs/billing-and-invoices.md | Tara |
-| billing.reissue_invoice | Ops can reissue a past invoice with new company details if it is from the current quarter | unconfirmed | Meera, email 2026-07 | Tara |
+| billing.reissue_invoice | Ops cannot reissue a past invoice with new company details, even from the current quarter; a new invoice has to be generated | unconfirmed | Meera, email 2026-07; human decision 2026-12-19 | Tara |
 | billing.payment_methods | Visa, Mastercard, Amex. Bank transfer only for Agency annual | confirmed | docs/billing-and-invoices.md | Tara |
 | billing.currency | Prices and charges are in USD only | confirmed | docs/billing-and-invoices.md | Tara |
 | billing.failed_payment_grace | 3 days grace after a failed charge, then status past_due and campaigns pause with reason subscription_inactive | confirmed | docs/billing-and-invoices.md | Tara |
@@ -60,7 +60,7 @@ Prices, limits and policies. One row per fact. Only rows with status `confirmed`
 | limits.daily_limit_default | New campaigns start at 50 per sender per day; 0 means the campaign sends nothing | confirmed | docs/daily-limits.md | Kabir |
 | hours.default | Working hours default to Mon to Fri, 09:00 to 17:00 | confirmed | docs/working-hours.md | Kabir |
 | hours.timezone | Working hours use the campaign's own timezone setting, not the lead's and not your browser's | confirmed | docs/working-hours.md | Kabir |
-| hours.lead_timezone | Sending in each lead's own timezone is coming in Q1 2027 | unconfirmed | Kabir, call 2026-10 | Kabir |
+| hours.lead_timezone | Sending in each lead's own timezone is coming in Q1 2027 | confirmed | Kabir, call 2026-10; human decision 2026-12-19 | Kabir |
 | hours.overnight | A window cannot cross midnight (end must be after start) | confirmed | docs/working-hours.md | Rohan |
 | campaign.status_values | draft, running, paused, ended | confirmed | docs/campaign-statuses.md | Kabir |
 | campaign.pause_reasons | manual, out_of_credits, sender_unavailable, subscription_inactive, bounce_rate_high | confirmed | docs/campaign-statuses.md | Rohan |
@@ -80,18 +80,18 @@ Prices, limits and policies. One row per fact. Only rows with status `confirmed`
 | integrations.salesforce | No native Salesforce integration; use the webhook or Zapier | confirmed | docs/integrations.md | Kabir |
 | integrations.zapier | Zapier works on all plans | confirmed | docs/integrations.md | Kabir |
 | api.access | Public API on Growth and Agency | confirmed | docs/integrations.md | Rohan |
-| api.rate_limit | 60 requests per minute per API key | unconfirmed | Rohan, Slack 2026-09 | Rohan |
+| api.rate_limit | 50 requests per minute per API key | confirmed | Rohan, Slack 2026-09; human decision 2026-12-19 | Rohan |
 | team.roles | Owner, Admin, Member. Only Owner and Admin see billing | confirmed | docs/team-seats.md | Kabir |
 | team.owner_transfer | Only the current Owner can transfer ownership (Settings > Team) | confirmed | docs/team-seats.md | Kabir |
 | deliverability.open_tracking | Open tracking is on by default; we suggest turning it off for first cold emails | confirmed | docs/deliverability.md | Kabir |
 | deliverability.custom_domain | Custom tracking domain via a CNAME to track.larkline.example | confirmed | docs/deliverability.md | Rohan |
 | support.hours | Monday to Friday, 08:00 to 18:00 UTC | confirmed | docs/getting-started.md | Meera |
 | support.first_response | First reply within 1 business day | confirmed | docs/getting-started.md | Meera |
-| support.agency_sla | 4 business hours first response for Agency | unconfirmed | sales deck, 2026-06 | Meera |
+| support.agency_sla | 4 business hours first response for Agency | confirmed | sales deck, 2026-06; human decision 2026-12-19 | Meera |
 | data.export | CSV export of leads and activity on every plan | confirmed | docs/account-and-data.md | Kabir |
-| data.retention_after_cancel | Workspace data is kept 90 days after cancellation, then deleted | unconfirmed | Kabir, Slack 2026-07 | Kabir |
+| data.retention_after_cancel | Workspace data is kept 90 days after cancellation, then deleted | confirmed | Kabir, Slack 2026-07; human decision 2026-12-19 | Kabir |
 | account.deletion | The Owner asks support; deletion is done within 30 days | confirmed | docs/account-and-data.md | Tara |
 | linkedin.inmail | InMail is not supported | confirmed | docs/sequences.md | Kabir |
 | linkedin.salesnav_import | Sales Navigator search import, up to 2,500 leads per search | unconfirmed | Kabir, call 2026-08 | Kabir |
 | agency.white_label | White-label client portal on Agency | unconfirmed | sales deck, 2026-06 | Kabir |
-| referral.discount | Referred customers get 20% off their first 3 months | unconfirmed | Meera, Slack 2026-06 | Tara |
+| referral.discount | Referred customers get 20% off their first 3 months | confirmed | Meera, Slack 2026-06; human decision 2026-12-19 | Tara |

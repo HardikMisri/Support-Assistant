@@ -3,3 +3,4 @@
 - Never print, log or commit a secret. Keys live in .env, which is never committed.
 - Never create accounts, never type passwords or keys. The human does that.
 - Do not build anything that is not in an approved Genesis task.
+- Nothing from docs/v0/heldout-ids.txt may ever be stored in the knowledge base. Every ingest must run the same check and show it.
