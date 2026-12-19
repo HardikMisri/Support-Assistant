@@ -1,5 +1,15 @@
 # V0 data report: rung split
 
+## Before: where the project stands at the end of V0
+
+| File | What it shows | Your number |
+|---|---|---|
+| `docs/v0/conversations.jsonl` | Your parse of the raw exports | conversations: **300** |
+| `docs/v0/data-report.md` | The rung split | kb / account / bug / ops: **139 / 52 / 30 / 79** (46.3% / 17.3% / 10.0% / 26.3%) |
+| Your score from Step 11 | How good your agent's labels were | agreement: **88.3%** (265/300) |
+| `docs/v0/heldout-ids.txt` and `ingest-set.jsonl` | The exam, locked away | **50 + 250** |
+| `kb/facts.md` | The facts a human confirmed | confirmed rows: **87** |
+
 Source: `docs/v0/conversations.jsonl` (300 conversations). Labels: `docs/v0/rungs.jsonl`.
 
 Labelled by a Haiku 5.5 worker against the four rung definitions in `environment/README.md`. The human reviewed 15 sample labels first (10 random, 5 harder); the 15 reviewed labels were given to the worker as examples for the other 285. After the full run the human set the annual-billing rule below. Rule used: the minimum rung that fully answers the customer; staff taking part does not raise the rung on its own.
